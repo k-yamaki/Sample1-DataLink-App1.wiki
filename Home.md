@@ -13,4 +13,4 @@
 　共有するアプリで、App Groupsを設定。  
 　PROJECTのTARGETSで、「Signing&Capabilities」で、「+Capability」をクリック。  
 　App Groupsをクリック。  
-　group.com.hiroshimamm.keiji.yamakiを指定  
+　group.com.〜を指定  
