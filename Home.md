@@ -10,7 +10,7 @@
   
 2.複数のアプリでデータを連携  
 　App Groupsを作る  
-　共有するアプリで、App Groupsを設定。　
+　共有するアプリで、App Groupsを設定。  
 　PROJECTのTARGETSで、「Signing&Capabilities」で、「+Capability」をクリック。  
 　App Groupsをクリック。  
 　group.com.hiroshimamm.keiji.yamakiを指定  
